@@ -189,7 +189,9 @@ export default function PostModal({
               <TouchableOpacity onPress={pickImage}>
                 <Ionicons name="image-outline" size={22} color="#1DA1F2" />
               </TouchableOpacity>
-           
+              <Text style={{ color: "#999", fontSize: 12 }}>
+                300 Characters left
+              </Text>
             </View>
           </View>
         </View>
